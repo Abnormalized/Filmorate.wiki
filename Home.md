@@ -8,6 +8,7 @@
 ## 3. Реализуем задачу
     3.1 Коммиты должны начинаться с заголовка Filmorate #<N>, где N - номер issue https://github.com/Abnormalized/Filmorate/issues
     3.2 Реализация задачи заканчивается успешным прохождением соответствующего теста из директории postman-tests
+![postma-tests](https://github.com/user-attachments/assets/9074fbca-804d-4c39-b64f-2831f6088cc1)
 ## 4. Выкладываем Pull Request (PR) и добавляем ревьюеров
     4.1 В случае возникновения конфликта с develop следуем rebase-стратегии
       - В своей ветке выполняем команду git pull --rebase origin develop
